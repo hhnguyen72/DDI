@@ -1,0 +1,4 @@
+Project: Mini Survey Analysis
+Created folders for data, notes, and ouput.
+Collected responses and saved unique animals
+

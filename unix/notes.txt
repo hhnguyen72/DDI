@@ -1,0 +1,4 @@
+
+To be fair, I have jcac experience with vim. Hated though since this is an old CLI. 
+Kinda of embrassing that I forgot whats CLI was than GUI.
+
